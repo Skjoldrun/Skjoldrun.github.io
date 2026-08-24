@@ -82,10 +82,10 @@ Copilot itself does **not write persistent temporary files** to disk in the trad
 ### How the Tools Work Together
 
 ```
-┌─────────────┐    ┌──────────────────┐    ┌─────────────┐
-│  VS Code    │    │ Visual Studio    │    │ Copilot CLI │
-│  (Extension)│    │ 2026 (native)    │    │ (gh copilot)│
-└──────┬──────┘    └────────┬─────────┘    └──────┬──────┘
+┌─────────────┐    ┌──────────────────┐     ┌─────────────┐
+│  VS Code    │    │ Visual Studio    │     │ Copilot CLI │
+│  (Extension)│    │ 2026 (native)    │     │ (gh copilot)│
+└──────┬──────┘    └────────┬─────────┘     └──────┬──────┘
        │                    │                      │
        └────────────┬───────┘──────────────────────┘
                     │
@@ -190,15 +190,15 @@ Independently from the execution environment dropdown, VS Code also supports **l
 
 ### IDE (VS Code / VS 2026) vs. Copilot CLI – When to Use What
 
-| | IDE (VS Code / VS 2026) | Copilot CLI (`gh copilot`) |
-|---|---|---|
-| **Writing/editing code** | Far superior (diffs, multi-file, agent) | Cannot do this |
-| **Forgot a shell command?** | Can do it too, but overkill | Perfect: `gh copilot suggest "find large files"` |
-| **Explain a command** | Can do it too | Perfect: `gh copilot explain "tar -xzf"` |
-| **CI/CD pipeline** | Not available | Only headless option |
-| **Quick question in terminal** | Need to open VS Code / use chat | Directly in terminal, no IDE switch |
-| **Agent Mode** | Full | Not available |
-| **Codebase context** | Full (open files, workspace, references) | None (only the prompt you provide) |
+|                                | IDE (VS Code / VS 2026)                  | Copilot CLI (`gh copilot`)                       |
+|--------------------------------|------------------------------------------|--------------------------------------------------|
+| **Writing/editing code**       | Far superior (diffs, multi-file, agent)  | Cannot do this                                   |
+| **Forgot a shell command?**    | Can do it too, but overkill              | Perfect: `gh copilot suggest "find large files"` |
+| **Explain a command**          | Can do it too                            | Perfect: `gh copilot explain "tar -xzf"`         |
+| **CI/CD pipeline**             | Not available                            | Only headless option                             |
+| **Quick question in terminal** | Need to open VS Code / use chat          | Directly in terminal, no IDE switch              |
+| **Agent Mode**                 | Full                                     | Not available                                    |
+| **Codebase context**           | Full (open files, workspace, references) | None (only the prompt you provide)               |
 
 **Summary:**
 - **For development work:** The IDE always wins. There is no scenario where the CLI is better for writing code.
@@ -246,14 +246,14 @@ Independently from the execution environment dropdown, VS Code also supports **l
 
 ### Additional Useful Settings
 
-| Setting | Description |
-|---|---|
-| `github.copilot.chat.localeOverride` | Override the language of chat responses |
-| `github.copilot.chat.scopeSelection` | Scope for `@workspace` search |
-| `github.copilot.chat.temporalContext.enabled` | Include recently edited files as context |
-| `github.copilot.nextEditSuggestions.enabled` | Next Edit Suggestions (NES) – proactive suggestions |
-| `github.copilot.chat.agent.autoFix` | Automatically fix errors after edits |
-| `chat.agent.maxRequests` | Max number of tool calls per agent turn |
+| Setting                                       | Description                                         |
+|-----------------------------------------------|-----------------------------------------------------|
+| `github.copilot.chat.localeOverride`          | Override the language of chat responses             |
+| `github.copilot.chat.scopeSelection`          | Scope for `@workspace` search                       |
+| `github.copilot.chat.temporalContext.enabled` | Include recently edited files as context            |
+| `github.copilot.nextEditSuggestions.enabled`  | Next Edit Suggestions (NES) – proactive suggestions |
+| `github.copilot.chat.agent.autoFix`           | Automatically fix errors after edits                |
+| `chat.agent.maxRequests`                      | Max number of tool calls per agent turn             |
 
 ---
 
@@ -261,14 +261,14 @@ Independently from the execution environment dropdown, VS Code also supports **l
 
 ### Overview of Copilot-Relevant Files
 
-| File | Path | Purpose | Format |
-|---|---|---|---|
-| **Copilot Instructions** | `.github/copilot-instructions.md` | Global instructions for all Copilot interactions | Markdown |
-| **Prompt Files** | `.github/prompts/*.prompt.md` | Reusable prompt templates | Markdown with YAML frontmatter |
-| **Code Instructions** | `.github/instructions/*.instructions.md` | Context-dependent rules (per glob pattern) | Markdown with YAML frontmatter |
-| **VS Code Settings** | `.vscode/settings.json` | Workspace-specific Copilot settings | JSON |
-| **MCP Config** | `.vscode/mcp.json` | MCP servers for the project | JSON |
-| **GitHub Copilot Config** | `.github/copilot-config.yml` | Content Exclusions (Enterprise) | YAML |
+| File                      | Path                                     | Purpose                                          | Format                         |
+|---------------------------|------------------------------------------|--------------------------------------------------|--------------------------------|
+| **Copilot Instructions**  | `.github/copilot-instructions.md`        | Global instructions for all Copilot interactions | Markdown                       |
+| **Prompt Files**          | `.github/prompts/*.prompt.md`            | Reusable prompt templates                        | Markdown with YAML frontmatter |
+| **Code Instructions**     | `.github/instructions/*.instructions.md` | Context-dependent rules (per glob pattern)       | Markdown with YAML frontmatter |
+| **VS Code Settings**      | `.vscode/settings.json`                  | Workspace-specific Copilot settings              | JSON                           |
+| **MCP Config**            | `.vscode/mcp.json`                       | MCP servers for the project                      | JSON                           |
+| **GitHub Copilot Config** | `.github/copilot-config.yml`             | Content Exclusions (Enterprise)                  | YAML                           |
 
 ### Yes, Almost Always Markdown – But Not Exclusively
 
@@ -465,10 +465,10 @@ applyTo: "**/Migrations/**"
 
 ## 6. Privacy Summary
 
-| Plan | Code Retention | Training | Telemetry |
-|---|---|---|---|
-| **Individual** | Not stored (opt-out available for snippets) | Opt-in | Yes, anonymized |
-| **Business** | Not stored | No | Yes, anonymized |
-| **Enterprise** | Not stored | No | Yes, admin-controlled |
+| Plan           | Code Retention                              | Training | Telemetry             |
+|----------------|---------------------------------------------|----------|-----------------------|
+| **Individual** | Not stored (opt-out available for snippets) | Opt-in   | Yes, anonymized       |
+| **Business**   | Not stored                                  | No       | Yes, anonymized       |
+| **Enterprise** | Not stored                                  | No       | Yes, admin-controlled |
 
 Official reference: [GitHub Copilot Trust Center](https://resources.github.com/copilot-trust-center/)
