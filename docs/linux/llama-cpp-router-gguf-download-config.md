@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Linux - llama.cpp router: GGUF dw and tuning
+title: Linux - llama.cpp router - GGUF dw and tuning
 parent: Linux
 ---
 
-# llama.cpp router: authenticated GGUF download and tuning
+# llama.cpp router - authenticated GGUF download and tuning
 
 Serving several LLMs with the llama.cpp multi-model router means downloading large GGUF files from [HuggingFace](https://huggingface.co/), placing them where the router expects them, and telling the router how much context and parallelism each model can afford. This article walks through an authenticated download (which lifts HuggingFace's anonymous bandwidth throttling), the KV-cache math that decides the `models.ini` values, and the reload pitfalls that can silently kill the router.
 
