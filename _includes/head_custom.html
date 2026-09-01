@@ -6,23 +6,3 @@
             jtd.setTheme('dark');
       }
   </script>
-
-<!-- Couple Mermaid diagrams to the page's dark/light theme -->
-<script type="module">
-  // Same CDN URL as just-the-docs -> the same ES-module instance.
-  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.esm.min.mjs';
-
-  if (window.jtd && window.jtd.setTheme && !window.__jtdMermaidThemeHooked) {
-    window.__jtdMermaidThemeHooked = true;
-    var originalSetTheme = window.jtd.setTheme;
-    window.jtd.setTheme = function (theme) {
-      originalSetTheme.apply(this, arguments);
-      try {
-        mermaid.initialize({ theme: theme === 'dark' ? 'dark' : 'default' });
-        mermaid.run({ querySelector: '.language-mermaid' });
-      } catch (e) {
-        // Mermaid not ready yet -> nothing to do
-      }
-    };
-  }
-</script>
