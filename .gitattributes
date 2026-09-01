@@ -1,0 +1,15 @@
+# Normalize line endings to LF for all text files.
+# Prevents CRLF/LF churn on Windows checkouts from showing every file as modified.
+* text=auto eol=lf
+
+# Keep binaries untouched
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.woff2 binary
+*.woff binary
+*.ttf binary
+*.eot binary
