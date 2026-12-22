@@ -1,7 +1,10 @@
 ﻿---
 layout: page
-title: Github Copilot - Overview
-parent: Other
+title: GitHub Copilot - Overview
+parent: AI
+redirect_from:
+  - /docs/other/copilot-overview
+  - /docs/other/copilot-overview.html
 ---
 
 # GitHub Copilot – How It Works, Files & Configuration

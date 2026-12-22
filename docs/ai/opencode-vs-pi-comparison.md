@@ -1,7 +1,10 @@
 ---
 layout: page
 title: AI Agents - OpenCode vs. Pi AI
-parent: Other
+parent: AI
+redirect_from:
+  - /docs/other/opencode-vs-pi-comparison
+  - /docs/other/opencode-vs-pi-comparison.html
 ---
 
 # OpenCode vs. Pi AI

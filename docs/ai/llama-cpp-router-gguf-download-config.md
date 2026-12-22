@@ -1,7 +1,10 @@
 ---
 layout: page
-title: Linux - llama.cpp router - GGUF dw and tuning
-parent: Linux
+title: AI - llama.cpp router: GGUF download and tuning
+parent: AI
+redirect_from:
+  - /docs/linux/llama-cpp-router-gguf-download-config
+  - /docs/linux/llama-cpp-router-gguf-download-config.html
 ---
 
 # llama.cpp router - authenticated GGUF download and tuning

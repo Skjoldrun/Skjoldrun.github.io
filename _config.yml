@@ -13,6 +13,7 @@ remote_theme: just-the-docs/just-the-docs
 plugins:
 # - jekyll-feed
 - jekyll-seo-tag
+- jekyll-redirect-from
 
 
 # Enable Mermaid diagrams (opt-in in just-the-docs).

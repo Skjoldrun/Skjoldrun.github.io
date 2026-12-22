@@ -1,7 +1,10 @@
 ---
 layout: page
-title: Other - opencode llama.cpp plugin with API key support
-parent: Other
+title: opencode llama.cpp plugin with API key support
+parent: AI
+redirect_from:
+  - /docs/other/opencode-llama-cpp-plugin
+  - /docs/other/opencode-llama-cpp-plugin.html
 ---
 
 # opencode llama.cpp plugin with API key support
