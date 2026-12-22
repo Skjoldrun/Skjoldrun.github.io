@@ -1,4 +1,4 @@
-﻿---
+---
 layout: page
 title: GitHub Copilot - Overview
 parent: AI
