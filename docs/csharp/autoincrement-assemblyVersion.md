@@ -7,7 +7,7 @@ parent: C#
 # Autoincrement AssemblyVersion
 
 **Note:**
-*This article describes a easy way for automatically incrementing the Assembly Versions without any further tooling. But I have tested some tools that are really worth to be looked at, like the [NerdBank.GitVersion](https://github.com/dotnet/Nerdbank.GitVersioning) in this [article](/docs/DevOps/cicd-versioning-NerdBankGitVersion.md).*
+*This article describes a easy way for automatically incrementing the Assembly Versions without any further tooling. But I have tested some tools that are really worth to be looked at, like the [NerdBank.GitVersion](https://github.com/dotnet/Nerdbank.GitVersioning) in this [article](/docs/DevOps/cicd-versioning-NerdBankGitVersion).*
 
 It can be useful to have a kind of versioning logic for your assemblies. Analyzing logs, comparing software assemblies in the wild or even having a history of versions will be easier with some kind of versioning.
 

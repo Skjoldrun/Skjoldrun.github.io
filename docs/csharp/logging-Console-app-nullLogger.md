@@ -6,7 +6,7 @@ parent: C#
 
 # Logging in ConsoleApps with Dependency Injection & NullLogger
 
-In the article [Logging in libraries, NullLogger](csharp-logging-in-libraries-nullLogger.md) I have described the concepts of logging with a manual injection of the logger instance by the Microsoft.Extensions.Logging LoggerFactory.
+In the article [Logging in libraries, NullLogger](/docs/csharp/logging-in-libraries-nullLogger) I have described the concepts of logging with a manual injection of the logger instance by the Microsoft.Extensions.Logging LoggerFactory.
 
 But how do you log with Serilog without explicitly calling the factory and injecting the logger by yourself?
 

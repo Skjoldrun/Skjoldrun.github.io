@@ -678,7 +678,7 @@ namespace Production.Utilities
 }
 ```
 
-*More about this in [Article about writing eventLog](/docs/csharp/write-win-eventlog-entry.md).*
+*More about this in [Article about writing eventLog](/docs/csharp/write-win-eventlog-entry).*
 
 
 ## Utility class to access the AppData folder with CompanyName and AssemblyName

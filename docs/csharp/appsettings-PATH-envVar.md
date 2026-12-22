@@ -27,7 +27,7 @@ Open the GUI with the Execute Dialog and type in `rundll32 sysdm.cpl,EditEnviron
 
 ### Console 
 
-I have another article covering this at [win-powershell-set-env-var](/docs/other/win-powershell-set-env-var.md), but in short you could use this PowerShell command:
+I have another article covering this at [win-powershell-set-env-var](/docs/powershell/win-powershell-set-env-var), but in short you could use this PowerShell command:
 
 ```shell
 [System.Environment]::SetEnvironmentVariable('PATH','Your_Path',[System.EnvironmentVariableTarget]::Machine)

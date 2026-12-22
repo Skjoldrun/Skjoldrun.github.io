@@ -18,7 +18,7 @@ An example for a service with its properties:
 
 ## Interactive Mode
 
-This class shows a possible implementation of the interactive mode, with [dependency injection](/docs/csharp/dependency-injection.md), [NerdBank Git Versioning](/docs/DevOps//cicd-versioning-NerdBankGitVersion.md), [Serilog logging](/docs/csharp/logging-in-libraries-nullLogger.md) and stopping a console app with `[Ctrl]+[C]`:
+This class shows a possible implementation of the interactive mode, with [dependency injection](/docs/csharp/dependency-injection), [NerdBank Git Versioning](/docs/DevOps/cicd-versioning-NerdBankGitVersion), [Serilog logging](/docs/csharp/logging-in-libraries-nullLogger) and stopping a console app with `[Ctrl]+[C]`:
 
 ```csharp
 internal static class Program
@@ -158,7 +158,7 @@ To configure the installer, you can now set some properties, like the name, the 
 
 ### Convert to SDK Style project
 
-I recommend to use the [Try-Convert Tool](/docs/csharp/migrate-sdk-project.md).
+I recommend to use the [Try-Convert Tool](/docs/csharp/migrate-sdk-project).
 Then add the needed Package References and further reduce the csproj entries.
 
 

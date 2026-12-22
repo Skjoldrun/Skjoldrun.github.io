@@ -183,6 +183,6 @@ CI runs typecheck and tests on every push to `main`.
 
 ## See also
 
-* Server-side setup of the router used above: [llama.cpp router - GGUF download and tuning](/docs/linux/llama-cpp-router-gguf-download-config.md)
-* opencode permission configuration: [opencode sudo permissions](/docs/linux/opencode-sudo-permissions.md)
-* OpenCode vs Pi comparison: [OpenCode vs Pi](/docs/other/opencode-vs-pi-comparison.md)
+* Server-side setup of the router used above: [AI - llama.cpp router: GGUF download and tuning](/docs/ai/llama-cpp-router-gguf-download-config)
+* opencode permission configuration: [AI - opencode sudo permissions](/docs/ai/opencode-sudo-permissions)
+* OpenCode vs Pi comparison: [OpenCode vs. Pi AI](/docs/ai/opencode-vs-pi-comparison)

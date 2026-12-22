@@ -344,6 +344,6 @@ Rule of thumb: pick the built-in router for minimal stack complexity and full co
 
 ## See also
 
-*Deep dive into authenticated GGUF downloads and KV-cache sizing for `models.ini`: [Linux - llama.cpp router: GGUF dw and tuning](/docs/linux/llama-cpp-router-gguf-download-config.md).*
+*Deep dive into authenticated GGUF downloads and KV-cache sizing for `models.ini`: [AI - llama.cpp router: GGUF download and tuning](/docs/ai/llama-cpp-router-gguf-download-config).*
 
-*Connecting VS Code Copilot to local model servers: [Github Copilot - Overview](/docs/other/copilot-overview.md).*
+*Connecting VS Code Copilot to local model servers: [GitHub Copilot - Overview](/docs/ai/copilot-overview).*

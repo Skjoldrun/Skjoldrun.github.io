@@ -14,7 +14,7 @@ I have created multiple YAML files, each for a specific pipeline in my repo. The
 
 [![YAML Pipeline files](/assets/images/articles/DevOps/DevOps_yaml_pipeline_files.png)](/assets/images/articles/DevOps/DevOps_yaml_pipeline_files.png)
 
-Each of these two files has a complete definition of a build pipe. Check the article [CI/CD Pipeline](/docs/DevOps/cicd-pipeline.md) for more details.
+Each of these two files has a complete definition of a build pipe. Check the article [CI/CD Pipeline](/docs/DevOps/cicd-pipeline) for more details.
 
 
 ## DevOps create a pipe with an existing YAML file

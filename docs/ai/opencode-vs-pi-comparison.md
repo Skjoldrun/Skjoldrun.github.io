@@ -350,4 +350,5 @@ Both are open-source (MIT license) and support 75-999+ LLM providers through Mod
 
 ## See Also
 
-*For more information about AI coding agents, see the [AI Agents](/docs/other/ai-agents-introduction.md) introduction article.*
+* [Pi Extensions: Location, Storage, and Loading](/docs/ai/pi-extensions-location-storage-and-loading) — how Pi extensions are structured and loaded
+* [Pi coding agent: system prompt, AGENTS.md and KV cache](/docs/ai/pi-agent-system-prompt-kv-cache) — how Pi assembles prompts and reuses the KV cache

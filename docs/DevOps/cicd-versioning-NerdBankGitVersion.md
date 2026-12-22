@@ -107,7 +107,7 @@ internal static readonly System.DateTime CustomDateTime = new System.DateTime(63
 
 ## version.json
 
-The package needs a single `version.json` in the root directory, or multiple project based `version.json` files with the configuration of the NBGV. This could be set in root besides the `Directory.Build.props` file with further project details like company info, authors and more ([read more about props files here](project-props-targets.md)).
+The package needs a single `version.json` in the root directory, or multiple project based `version.json` files with the configuration of the NBGV. This could be set in root besides the `Directory.Build.props` file with further project details like company info, authors and more ([read more about props files here](/docs/csharp/project-props-targets)).
 
 A simple example could look like this:
 

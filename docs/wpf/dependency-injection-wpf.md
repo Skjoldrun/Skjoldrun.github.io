@@ -6,7 +6,7 @@ parent: WPF
 
 # Dependency Injection in WPF
 
-I wrote a base article to Dependency Injection [here](/docs/csharp/dependency-injection.md). This article takes the topic a little bit further and shows how to add DI into a WPF project.
+I wrote a base article to Dependency Injection [here](/docs/csharp/dependency-injection). This article takes the topic a little bit further and shows how to add DI into a WPF project.
 
 First of all we delete the default start of the MainWindow from the `App.xaml` file:
 
