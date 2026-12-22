@@ -59,7 +59,7 @@ python3 -m venv /opt/hf-venv
 Log in once; the token is stored in `~/.cache/huggingface/token` with mode `600`, readable only by you:
 
 ```bash
-/opt/hf-venv/bin/hf auth login --token hf_xxxxxxxxxxxxxxxx
+/opt/hf-venv/bin/hf auth login --token hf_xxx
 # Token is valid (permission: read)
 # Your token has been saved to /home/you/.cache/huggingface/token
 ```
@@ -124,6 +124,8 @@ Trade-offs for a 27B-parameter model:
 Pick based on free RAM plus how much context you intend to serve (next section).
 
 ## The KV-cache math that decides context and parallelism
+
+> New to the KV cache? [KV Cache explained](/docs/ai/kv-cache-explained) introduces the concept; this section plugs it into `models.ini` sizing.
 
 The `models.ini` values are not guesses: context (`c`) and slots (`parallel`) multiplied by the per-token KV size must fit in RAM together with the weights.
 

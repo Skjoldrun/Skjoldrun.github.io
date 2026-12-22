@@ -92,6 +92,8 @@ The prompt is **rebuilt from disk** only on specific events, not per turn:
 
 ## 3. KV cache and prompt caching in llama.cpp
 
+> New to the KV cache? [KV Cache explained](/docs/ai/kv-cache-explained) covers the basics: what is stored, why prefix order decides reuse, and what breaks it.
+
 This is the part that most affects latency. llama.cpp stores the computed **keys and values (KV cache)** of every token in a **slot**. Because each entry is positional — it depends on everything before it — a new request can **reuse** the cached entries for any prefix it shares with the previous request.
 
 The unit of reuse is a **prefix**. Tokens `0..k` are reused only if they are the **same tokens in the same order**. From the first difference onward, every subsequent entry was computed against a context that no longer applies.
