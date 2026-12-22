@@ -348,7 +348,7 @@ public bool CheckIfIsWithinWorkingHours(DateTime dateTimeNow, string periodStart
 
 ## Test with MemberData
 
-The upper Method can be tested with a xUnit Theory, but InlineData cannot handle DateTime objects besides the other wanted parameters. Therefore we can use the call for `[MemberData(nameof(ParamData))]` and the definition of a static Method named `ParamData`, wich returns objects with the needed parameters: 
+The upper Method can be tested with a xUnit Theory, but InlineData cannot handle DateTime objects besides the other wanted parameters. Therefore we can use the call for `[MemberData(nameof(ParamData))]` and the definition of a static Method named `ParamData`, which returns objects with the needed parameters: 
 
 ```csharp
 public class BeckhoffPulseCheckerTest

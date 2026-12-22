@@ -123,7 +123,7 @@ The MSI would have a cab archive file per default, but with the `<MediaTemplate 
 
 ## AppIcon and links
 
-If you have an icon file for you application, you can add it to be displayed in the OS "Programs and Features" dialog. The setup can also contain help links for further information (`$(var.ProductHelpLink)` is defined on the top of the file):
+If you have an icon file for your application, you can add it to be displayed in the OS "Programs and Features" dialog. The setup can also contain help links for further information (`$(var.ProductHelpLink)` is defined on the top of the file):
 
 ```xml
 <!-- Conditional Block checking if env var exists and if it has specific value for changing the Shortcut name -->

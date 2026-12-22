@@ -47,7 +47,7 @@ Theres a quick start guide on from MahApps: [Wiki QuickStart](https://github.com
 
 **Change View to MahApps Window**
 
-Change the `Window` to the `mah:MetroWindow`and add the `xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"` as namespace:
+Change the `Window` to the `mah:MetroWindow` and add the `xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls"` as namespace:
 
 [![MahApps Preview](/assets/images/articles/theme-mahApps/mahApp-window-View.png)](/assets/images/articles/theme-mahApps/mahApp-window-View.png)
 
@@ -360,7 +360,7 @@ namespace HelloWorldWPF.Model
 
 **ClientCommand class**
 
-The ClientCommand class enables binding methods from the VieModel into the View. This represents a reusable base class to setup the needed functionality and adds the possibility to deactivate the command in configured situations. You can disable the bound UI element with this as well.
+The ClientCommand class enables binding methods from the ViewModel into the View. This represents a reusable base class to setup the needed functionality and adds the possibility to deactivate the command in configured situations. You can disable the bound UI element with this as well.
 
 ```csharp
 using System;

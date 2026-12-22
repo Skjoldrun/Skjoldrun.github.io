@@ -10,7 +10,7 @@ parent: WPF
 
 ## App.xaml
 
-Add hte MVVM folder structure in the WPF project:
+Add the MVVM folder structure in the WPF project:
 
 [![folder structure](/assets/images/articles/MVVM-Tutorial/Folder-structure.png)](/assets/images/articles/MVVM-Tutorial/Folder-structure.png)
 
@@ -129,10 +129,10 @@ namespace HelloWorldWPF.Model
 
 ## View
 
-THe View has the design and UI elements and could have some Code-behind, too. For MVVM, you only ever should add code -behind, if this only has to do with the View itself, but never to control, or manipulate data or other parts of the program. Such implementation always should be in the ViewModels to keep the View independent from the lower levels.
+The View has the design and UI elements and could have some Code-behind, too. For MVVM, you only ever should add code -behind, if this only has to do with the View itself, but never to control, or manipulate data or other parts of the program. Such implementation always should be in the ViewModels to keep the View independent from the lower levels.
 
 Views are written in XAML and reference their ViewModel as DataContext. Therefore the Namespace gets registered with `xmlns:vm="clr-namespace:MyMVVMProject.ViewModel"` and a linking with `<Window.DataContext><vm:HelloWorldViewModel/></Window.DataContext>` is one version of connecting the ViewModel with the Model.
-The DataContext can also be connected in the Code-Behind with `DataContext = new HelloWorldViewModel();` or in ressource tables in the App.xml.
+The DataContext can also be connected in the Code-Behind with `DataContext = new HelloWorldViewModel();` or in resource tables in the App.xaml.
 
 [![View](/assets/images/articles/MVVM-Tutorial/View.png)](/assets/images/articles/MVVM-Tutorial/View.png)
 

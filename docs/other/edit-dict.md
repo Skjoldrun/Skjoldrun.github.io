@@ -14,4 +14,4 @@ To edit the Windows dictionary and extend it with custom entries you can open a 
 
 [![appdata folder](/assets/images/articles/win/appdata-folder.png)](/assets/images/articles/win/appdata-folder.png)
 
-OPen the file `default.dic` with an editor of your choice. Now you can add custom entries and modify already existing ones. Just don't delete the language id: `#LID 1031` in my case.
+Open the file `default.dic` with an editor of your choice. Now you can add custom entries and modify already existing ones. Just don't delete the language id: `#LID 1031` in my case.

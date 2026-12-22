@@ -99,7 +99,7 @@ The MSI would have a cab archive file per default, but with the `<MediaTemplate 
 
 ## AppIcon and links
 
-If you have an icon file for you application, you can add it to be displayed in the OS "Programs and Features" dialog. The setup can also contain help links for further information (`$(var.ProductHelpLink)` is defined on the top of the file):
+If you have an icon file for your application, you can add it to be displayed in the OS "Programs and Features" dialog. The setup can also contain help links for further information (`$(var.ProductHelpLink)` is defined on the top of the file):
 
 ```xml
 <!-- Conditional Block checking if env var exists and if it has specific value for changing the Shortcut name -->
@@ -402,7 +402,7 @@ This can be set without worries if you test your MSI package yourself after buil
 The CI/CD Build order would now be:
 * build the main Project with all necessary files for the app
 * sign those files with a cert, e.g. with singTool from Windows SDK
-* now start building the Setup which harvests teh signed files from the first build
+* now start building the Setup which harvests the signed files from the first build
 * sign the MSI setup itself 
 
 > **Note:** If the sign process takes forever for a huge project, you can test excluding the dlls and only sign your exe files.

@@ -27,7 +27,7 @@ Cool thing is that you can even use remote themes, which will not be downloaded 
 
 I use a theme, called [Just the Docs](https://github.com/just-the-docs/just-the-docs) for this site and have customized it a little bit for my needs. 
 
-AS remote theme it gets loaded and built within the build pipe and I have not to fiddle around with its theme source files for its basic display. Only if I want to change something about the theme, I can create the same folder structure and files to be overwritten on load. The theme files I create in my repo are then higher in rank and overwrite the base remote ones. You can customize basic things like CSS, scripts or even build a dark theme / light theme switch, like I did.
+As a remote theme it gets loaded and built within the build pipe and I don't have to fiddle around with its theme source files for its basic display. Only if I want to change something about the theme, I can create the same folder structure and files to be overwritten on load. The theme files I create in my repo are then higher in rank and overwrite the base remote ones. You can customize basic things like CSS, scripts or even build a dark theme / light theme switch, like I did.
 
 
 ## custom theme switch
@@ -76,7 +76,7 @@ The switcher code gets included in the `_layouts\default.html` file in the main 
 
 ## Lightbox Integration
 
-Lightbox is a JavaScript and css implementation to show linked images in a loaded lightbox, wich is like a overlay box to open the image in front and in focus of the site. The used lightbox JS Code is listed down below (Source: [jekyllcodex.org](https://jekyllcodex.org/without-plugin/lightbox/#)). To use this with the just-the-docs Jekyll theme, the JS and the CSS should be placed in the assets folder in each a JS folder and a css folder. These are loaded on top of the remote loaded just-the-docs theme folders and the new files are deployed besides the originals. You have to link the JS and CSS in the footer_custom.html file for just-the-docs to load them:
+Lightbox is a JavaScript and css implementation to show linked images in a loaded lightbox, which is like an overlay box to open the image in front and in focus of the site. The used lightbox JS Code is listed down below (Source: [jekyllcodex.org](https://jekyllcodex.org/without-plugin/lightbox/#)). To use this with the just-the-docs Jekyll theme, the JS and the CSS should be placed in the assets folder in each a JS folder and a css folder. These are loaded on top of the remote loaded just-the-docs theme folders and the new files are deployed besides the originals. You have to link the JS and CSS in the footer_custom.html file for just-the-docs to load them:
 
 [**_includes/footer_custom.html**](https://github.com/Skjoldrun/Skjoldrun.github.io/blob/main/_includes/footer_custom.html)
 ```html
@@ -84,7 +84,7 @@ Lightbox is a JavaScript and css implementation to show linked images in a loade
 <script src="/assets/js/lightbox.js"></script>
 ```
 
-After that you have to activate each image you wnat to be clickable with surrounding it with a md link to itself:
+After that you have to activate each image you want to be clickable with surrounding it with a md link to itself:
 
 ```md
 ![image alt text](/path to image)

@@ -6,7 +6,7 @@ parent: C#
 
 # Dependency Injection
 
-Dependency Injection is an implementation of the Dependency Inversion Principle, wich stands for the D in [SOLID](https://en.wikipedia.org/wiki/SOLID).
+Dependency Injection is an implementation of the Dependency Inversion Principle, which stands for the D in [SOLID](https://en.wikipedia.org/wiki/SOLID).
 
 With Dependency Inversion classes "wish" for their dependencies and the using caller has to deliver these dependencies on instantiation.
 

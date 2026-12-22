@@ -13,7 +13,7 @@ JSON files are great for configurations, datastorage, mappings, etc. Reading and
 
 ## JSON Structure and C# Mapping class
 
-The JSON structure can be given by the C# class, wich defines how the JSON will be written. But if you have a JSON file and structure already defined, you need to build the matching C# class to be able to deserialize the data from JSON to an C# object.
+The JSON structure can be given by the C# class, which defines how the JSON will be written. But if you have a JSON file and structure already defined, you need to build the matching C# class to be able to deserialize the data from JSON to an C# object.
 
 
 ### Deserialization Example

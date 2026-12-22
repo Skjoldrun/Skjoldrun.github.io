@@ -15,7 +15,7 @@ I use this from my [Winsomnia](https://github.com/Skjoldrun/Winsomnia) and [Stan
 
 ## Setup
 
-Create a ressource dictionary in the App.xaml file:
+Create a resource dictionary in the App.xaml file:
 
 [![StandUpMate Systemtray Icon](/assets/images/articles/systemtray-icon/ressourcedic-app.xaml.png)](/assets/images/articles/systemtray-icon/ressourcedic-app.xaml.png)
 
@@ -127,7 +127,7 @@ namespace Winsomnia
 }
 ```
 
-The ressource for it is a bit smaller than the example on the top of the article:
+The resource for it is a bit smaller than the example on the top of the article:
 
 ```xml
 <tb:TaskbarIcon x:Key="NotifyIcon"

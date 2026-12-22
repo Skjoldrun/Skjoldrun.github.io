@@ -2,7 +2,7 @@
 
 Welcome to my knowledgebase site!
 
-My Name is David.
+My name is David.
 
 ![David](/assets/images/David_Halletz.png)
 
@@ -13,7 +13,7 @@ This is my knowledgebase project for technical and programming topics. The artic
 I work as a software engineer in the chemical industry. Before that I studied computer science at TH Rosenheim and worked as an administrator / ERP system developer and as an IT consultant. 
 My hobbies include technology, reading fantasy and science fiction books, weightlifting, archery and gaming.
 
-You can contact me with [david.halletz@posteo.de](mail-to:david.halletz@posteo.de) or via [LinkedIn](https://www.linkedin.com/in/david-halletz/).
+You can contact me with [david.halletz@posteo.de](mailto:david.halletz@posteo.de) or via [LinkedIn](https://www.linkedin.com/in/david-halletz/).
 
 ### Built with
 

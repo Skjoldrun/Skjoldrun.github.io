@@ -34,7 +34,7 @@ $pwd = Read-Host -AsSecureString -Prompt "Enter password"
 
 ## CI Pipeline Usage
 
-If teh password comes from a secure pipeline variable, the password is still a string within the pipeline and cannot be received and implicitly converted to SecureString. So teh param definition has to be String and the password then to be converted to SecureString in the script:
+If the password comes from a secure pipeline variable, the password is still a string within the pipeline and cannot be received and implicitly converted to SecureString. So the param definition has to be String and the password then to be converted to SecureString in the script:
 
 ```powershell
 # Parameter

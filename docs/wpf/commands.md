@@ -41,7 +41,7 @@ namespace StandUpMate.Command
 }
 ```
 
-This can be then used linke in the following example, where I want to open a settings window, but only if it is not already opened yet:
+This can be then used like in the following example, where I want to open a settings window, but only if it is not already opened yet:
 
 ```csharp
 /// <summary>

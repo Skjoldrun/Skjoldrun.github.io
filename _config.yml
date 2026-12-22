@@ -2,7 +2,7 @@
 # basic jekyll config
 # ###
 title: Skjoldrun Knowledgebase
-email: skjoldrun@posteo.de
+email: david.halletz@posteo.de
 description: >- # this means to ignore newlines until "baseurl:"
   This is my knowledgebase for tech and programming topics. It's about C#, WPF, .NET, SQL and other categories.
 baseurl: "" # the subpath of your site, e.g. /blog

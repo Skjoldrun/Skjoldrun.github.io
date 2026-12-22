@@ -41,8 +41,8 @@ Invoke-Command -ComputerName $Server -Credential $Credential -ConfigurationName 
 } 
 ```
 
-This solves the second hob missing privileges f the first approach and lets you access the further remote machines, as long as the used credentials have the proper privileges of course.
+This solves the second hop missing privileges of the first approach and lets you access the further remote machines, as long as the used credentials have the proper privileges of course.
 
 ### Using arguments in the ScriptBlock
 
-You even can use outer variables as arguments in the inner ScriptBlock with `$Using:<varname>` or `$args[0]` and a listed `-AgrumentList <var1>, <var2>` after the ScriptBlock.
+You even can use outer variables as arguments in the inner ScriptBlock with `$Using:<varname>` or `$args[0]` and a listed `-ArgumentList <var1>, <var2>` after the ScriptBlock.

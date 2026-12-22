@@ -8,7 +8,7 @@ parent: C#
 
 The `PostBuild` Event can run additional scripts and steps after the dotnet Build process has run. 
 
-You can configure that with adding the following Entries into the `cspoj` file:
+You can configure that with adding the following Entries into the `csproj` file:
 
 ```xml
 <Target Name="PostBuild" AfterTargets="PostBuildEvent">
@@ -31,4 +31,4 @@ ECHO Copy Changes.md into _buildconfig ...
 XCOPY "%1\Changes.md" "%1\%2\_buildconfig\" /F /R /Y /I
 ```
 
-In this case the `changes.md`file and some precompiled dlls would be copied into the output directory. THe console output of that lands in the output window of VS Studio.
+In this case the `changes.md` file and some precompiled dlls would be copied into the output directory. The console output of that lands in the output window of VS Studio.

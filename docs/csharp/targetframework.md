@@ -65,7 +65,7 @@ The [.NET Framework compatibility mode](https://learn.microsoft.com/en-us/dotnet
 
 ## .NET and .NET Framework parallel Project Files and Solutions
 
-Another possibility would be to use two separate project and solution files for the TargetFrameworks. You then have to create solutions  and internal project files for each Targetframework wich only uses its certain target, but both include the same code files. The code files then have to be compatible with each TargetFramework must be written on the lower framework and C# language level.
+Another possibility would be to use two separate project and solution files for the TargetFrameworks. You then have to create solutions  and internal project files for each Targetframework which only uses its certain target, but both include the same code files. The code files then have to be compatible with each TargetFramework must be written on the lower framework and C# language level.
 
 This approach has the flaw, that you always have to be sure to not alter the base coding files in a way to break the other solution and project files. Keeping both in sync could be really hard.
 

@@ -18,7 +18,7 @@ Open this installer and continue until you get to choose the MSI Tools:
 
 [![MSI Tools install](/assets/images/articles/msi-tool-orca/installer-msi-tools-select.png)](/assets/images/articles/msi-tool-orca/installer-msi-tools-select.png)
 
-After installing it, browse to the target directory. THere you'll find the msi install package for Orca at `C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86` as file `Orca-x86_en-us.msi`.
+After installing it, browse to the target directory. There you'll find the msi install package for Orca at `C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x86` as file `Orca-x86_en-us.msi`.
 
 After installing it you have the option to open MSI packages with Orca and inspect their values:
 

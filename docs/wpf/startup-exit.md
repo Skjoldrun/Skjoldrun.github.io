@@ -123,7 +123,7 @@ private static bool CheckIfDoubleStarted()
 }
 ```
 
-This example just shows a `MessageBox` to the user adn closes the application gracefully.
+This example just shows a `MessageBox` to the user and closes the application gracefully.
 
 
 ## Closing the application
@@ -180,7 +180,7 @@ This also applies to the exit of the app, which can be extended with a custom me
 [![App.xaml](/assets/images/articles/startup-exit/startup-exit-methods.png)](/assets/images/articles/startup-exit/startup-exit-methods.png)
 
 This is a way to init a logger on startup and flush it on exiting the app.
-But you can also use the `OnStartup` and `OnExit` methods to prepare you application or do same final work on exiting it. Heres an example which shows the ideal order of execution if all four methods are on the application *(But be aware that this is not guaranteed and the opening of the view can be parallel to the OnStartup event!)*:
+But you can also use the `OnStartup` and `OnExit` methods to prepare your application or do some final work on exiting it. Here is an example which shows the ideal order of execution if all four methods are on the application *(But be aware that this is not guaranteed and the opening of the view can be parallel to the OnStartup event!)*:
 
 [![method-order](/assets/images/articles/startup-exit/method-order.png)](/assets/images/articles/startup-exit/method-order.png)
 

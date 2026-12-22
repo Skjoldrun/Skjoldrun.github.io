@@ -11,7 +11,7 @@ The MS DevOps CI pipeline can have several triggers defined on top of the yaml f
 
 ## Multiple branches, multiple pipelines
 
-Imagine you have a `main` branch for production releases, wich only gets merged into from the beta branch. The `beta` branch has its source code only tested in it's own beta environment with it's Release pipe. The developers work in the `development` branch and subbranches for features.
+Imagine you have a `main` branch for production releases, which only gets merged into from the beta branch. The `beta` branch has its source code only tested in it's own beta environment with it's Release pipe. The developers work in the `development` branch and subbranches for features.
 
 The branches could look something like this:
 
@@ -25,7 +25,7 @@ The branches could look something like this:
 
 You could create three build pipes for this and have one pipe that only produces artifacts from the `main` branch and is coupled with the production release pipe. THis build pipe produces the client assemblies, the server assemblies, a MSI setup and maybe an Outlook AddIn.
 
-The `beat` branch build pipe only triggers if the `beta` branch receives updates and produces artifacts for the beta environment release pipe, wich is a staging environment to test code update before releasing them to production.
+The `beta` branch build pipe only triggers if the `beta` branch receives updates and produces artifacts for the beta environment release pipe, which is a staging environment to test code update before releasing them to production.
 
 The `development` build pipe should be triggered from all other branches, like the `development` branch itself, but also the `feature 01` branch, or the `feature\somethingSpecial` branch and others.
 
@@ -75,4 +75,4 @@ trigger:
      - 'main'
 ```
 
-The `main` pipe doesn't need double tapping. Were not talking about zombies here, right? 🧟
+The `main` pipe doesn't need double tapping. We're not talking about zombies here, right? 🧟

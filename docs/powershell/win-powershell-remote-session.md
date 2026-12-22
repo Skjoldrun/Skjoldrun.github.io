@@ -43,7 +43,7 @@ You can now use this config for opening the session:
 Enter-PSSession -ComputerName YOUR_REMOTE_COMPUTER -Credential $Cred -ConfigurationName AdminCredConfig
 ```
 
-This solves the second hob missing privileges f the first approach and lets you access the further remote machines, as long as the used credentials have the proper privileges of course.
+This solves the second hop missing privileges of the first approach and lets you access the further remote machines, as long as the used credentials have the proper privileges of course.
 
 
 # SSL encryption and certificate

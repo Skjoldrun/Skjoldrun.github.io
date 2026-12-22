@@ -53,4 +53,4 @@ Save the file and the theme should be available in your SSMS to activate.
 
 # Problem with updates / upgrades
 
-The theme gets dropped after an update / upgrade and you have to repeat the upper steps again. I recommend the powershell script as it is fast and handy.
+The theme gets dropped after an update / upgrade and you have to repeat the steps above. I recommend the powershell script as it is fast and handy.

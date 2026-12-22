@@ -6,7 +6,7 @@ parent: Other
 
 # Package locations and config
 
-The NuGet packages are stored in local caches on you computer. Solution-local packages folders are no longer used by .NET Core and Visual Studio. The command to list user-specific folders is:
+The NuGet packages are stored in local caches on your computer. Solution-local packages folders are no longer used by .NET Core and Visual Studio. The command to list user-specific folders is:
 
 ```shell
 dotnet nuget locals all --list
@@ -15,10 +15,10 @@ dotnet nuget locals all --list
 A typical output can be something like this:
 
 ```shell
-http-cache: C:\Users\halletz\AppData\Local\NuGet\v3-cache
-global-packages: C:\Users\halletz\.nuget\packages\
-temp: C:\Users\halletz\AppData\Local\Temp\NuGetScratch
-plugins-cache: C:\Users\halletz\AppData\Local\NuGet\plugins-cache
+http-cache: C:\Users\<you>\AppData\Local\NuGet\v3-cache
+global-packages: C:\Users\<you>\.nuget\packages\
+temp: C:\Users\<you>\AppData\Local\Temp\NuGetScratch
+plugins-cache: C:\Users\<you>\AppData\Local\NuGet\plugins-cache
 ```
 
 Notice that the machine-wide folder isn't listed with this. It is defined at Visual Studio settings: Options -> NuGet Package Manager -> Package Sources. By default it is:

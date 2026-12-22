@@ -119,7 +119,7 @@ The pipeline passwort variable is a secret and has to be mapped to a local decry
 
 [![deploy files](/assets/images/articles/DevOps/DevOps_win_service_pwmap.png)](/assets/images/articles/DevOps/DevOps_win_service_pwmap.png)
 
-The sc.exe creates or installs teh service, then sets its description and finally configures the failure recovery to restart the service.
+The sc.exe creates or installs the service, then sets its description and finally configures the failure recovery to restart the service.
 
 ```shell
 $MachineName = $Env:TargetMachine

@@ -184,7 +184,7 @@ SET installUtilPath="C:\Windows\Microsoft.NET\Framework\v4.0.30319"
 SET serviceName=SomeService
 SET serviceUser=SomeUser
 
-REM Change to InstalUtils path
+REM Change to InstallUtil path
 C:
 CD %installUtilPath%
 
@@ -207,7 +207,7 @@ SET sourcePath=%cd%
 SET installUtilPath="C:\Windows\Microsoft.NET\Framework\v4.0.30319"
 SET serviceName=SomeService
 
-REM Change to InstalUtils path
+REM Change to InstallUtil path
 C:
 CD %installUtilPath%
 
@@ -420,7 +420,7 @@ Installing and uninstalling the service can be executed via script, for example 
 ```powershell
 # Installs a service with given configurations for user, path, restart etc.
 # open a PowerShell Terminal with Administrator privileges
-# sc.exe is needed in Powershell to not call teh sc commandlet for set content
+# sc.exe is needed in Powershell to not call the sc commandlet for set content
 
 $ServiceName = "WindowsServiceEDU"  
 $DisplayName = "WindowsServiceEDU some Displayname"
@@ -441,7 +441,7 @@ sc.exe failure $ServiceName reset= 30 actions= restart/5000  # Set restart optio
 ```powershell
 # Deletes the service if not running any more, else mark for deletion after stop
 # open a PowerShell Terminal with Administrator privileges
-# sc.exe is needed in Powershell to not call teh sc commandlet for set content
+# sc.exe is needed in Powershell to not call the sc commandlet for set content
 
 $ServiceName = "WindowsServiceEDU"
 
