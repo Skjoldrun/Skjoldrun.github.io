@@ -1,0 +1,27 @@
+name: Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Lint articles (links, images, fences, secrets)
+        run: python3 scripts/lint.py
+
+      - name: Codespell (advisory)
+        continue-on-error: true
+        run: |
+          pip install codespell
+          codespell docs index.md README.md --skip="*.png,*.gif,*.ico,*.jpg"
