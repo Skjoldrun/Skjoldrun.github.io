@@ -1,6 +1,6 @@
 ---
 layout: page
-title: AI - Pi Agent: system prompt, AGENTS.md and KV cache
+title: AI - Pi Agent system prompt, AGENTS.md and KV cache
 parent: AI
 ---
 

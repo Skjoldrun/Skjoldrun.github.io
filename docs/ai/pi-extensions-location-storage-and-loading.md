@@ -1,6 +1,6 @@
 ---
 layout: page
-title: AI - Pi Extensions: Location, Storage, and Loading
+title: AI - Pi Extensions
 parent: AI
 ---
 

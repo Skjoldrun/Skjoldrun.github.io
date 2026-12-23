@@ -1,10 +1,10 @@
 ---
 layout: page
-title: AI - Agents: OpenCode vs. Pi AI
+title: AI - OpenCode vs. Pi Agent
 parent: AI
 ---
 
-# OpenCode vs. Pi AI
+# OpenCode vs. Pi Agent
 
 This article compares two open-source AI coding agents: **OpenCode** (anomalyco/opencode) and **Pi** (earendil-works/pi). Both are powerful tools for AI-assisted development, but they differ significantly in architecture, features, and target audience.
 
