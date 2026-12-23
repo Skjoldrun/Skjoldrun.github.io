@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Pi coding agent — system prompt, AGENTS.md and KV cache
+title: AI - Pi Agent: system prompt, AGENTS.md and KV cache
 parent: AI
 redirect_from:
   - /docs/other/pi-agent-system-prompt-kv-cache

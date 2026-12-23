@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "AI - llama.cpp router: GGUF download and tuning"
+title: "AI - llama.cpp router: GGUF and tuning"
 parent: AI
 redirect_from:
   - /docs/linux/llama-cpp-router-gguf-download-config

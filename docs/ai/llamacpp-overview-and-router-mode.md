@@ -1,6 +1,6 @@
 ---
 layout: page
-title: AI - llama.cpp Overview and Router Mode
+title: AI - llama.cpp and Router Mode
 parent: AI
 ---
 
