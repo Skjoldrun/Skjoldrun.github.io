@@ -2,9 +2,6 @@
 layout: page
 title: AI - opencode sudo permissions
 parent: AI
-redirect_from:
-  - /docs/linux/opencode-sudo-permissions
-  - /docs/linux/opencode-sudo-permissions.html
 ---
 
 # opencode sudo permissions
